@@ -1,0 +1,29 @@
+:host {
+    display: block;
+}
+
+h1 {
+    font: 56px/1.06 Georgia, 'Times New Roman', serif;
+}
+
+.brand-logo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    max-width: 290px;
+    object-fit: contain;
+}
+
+.brand-motto {
+    font-family: Georgia, serif;
+}
+
+h2 {
+    font-family: Georgia, serif;
+}
+
+@media (max-width: 767px) {
+    h1 {
+        font-size: 44px;
+    }
+}
